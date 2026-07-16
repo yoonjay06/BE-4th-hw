@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>자기소개 카드</title>
+<style>
+  body {
+    font-family: "Malgun Gothic", sans-serif;
+    background: #F6F4FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  .card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 40px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(33, 21, 47, 0.1);
+  }
+  .avatar { font-size: 48px; margin-bottom: 12px; }
+  h1 { margin: 0 0 4px; color: #21152F; }
+  .age { color: #777186; margin: 0 0 16px; }
+  .intro { color: #2E283B; line-height: 1.5; margin-bottom: 20px; }
+  .tags { list-style: none; padding: 0; display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+  .tags li {
+    background: #EEEAFB;
+    color: #3C3CFF;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">🙂</div>
+    <h1>재원</h1>
+    <p class="age">20살</p>
+    <p class="intro">백엔드 스터디를 운영하는 개발자 지망생입니다.</p>
+    <ul class="tags">
+      <li>Django</li>
+      <li>Python</li>
+      <li>Git</li>
+    </ul>
+  </div>
+</body>
+</html>
