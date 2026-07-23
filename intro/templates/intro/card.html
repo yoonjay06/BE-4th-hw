@@ -1,8 +1,5 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="UTF-8">
-<title>자기소개 카드</title>
+{% extends "base.html" %}
+{% block content %}
 <style>
   body {
     font-family: "Malgun Gothic", sans-serif;
@@ -35,18 +32,18 @@
     font-weight: bold;
   }
 </style>
-</head>
-<body>
+{% endblock %}
+
+{% block avatar %}
   <div class="card">
     <div class="avatar">🙂</div>
-    <h1>재원</h1>
-    <p class="age">20살</p>
-    <p class="intro">백엔드 스터디를 운영하는 개발자 지망생입니다.</p>
+    <h1>{{ name }}</h1>
+    <p class="age">{{ age }}살</p>
+    <p class="intro">{{ intro }}</p>
     <ul class="tags">
-      <li>Django</li>
-      <li>Python</li>
-      <li>Git</li>
+      {% for tag in tags %}
+      <li>{{ tags }}</li>
+      {% endfor %}
     </ul>
   </div>
-</body>
-</html>
+{% endblock %}
